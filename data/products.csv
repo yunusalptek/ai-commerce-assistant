@@ -1,0 +1,31 @@
+id,name,category,price,style,material,description,product_url
+1,Modern Linen Sofa,sofa,799,modern,linen,Compact two-seat linen sofa designed for apartments and small living rooms.,https://example.com/p1
+2,Scandinavian Oak Sofa,sofa,999,scandinavian,wood,Clean-lined oak frame sofa with neutral cushions and minimalist styling.,https://example.com/p2
+3,Apartment Comfort Sofa,sofa,699,minimalist,fabric,Space-efficient sofa ideal for studio apartments and compact layouts.,https://example.com/p3
+4,Leather Lounge Sofa,sofa,1299,modern,leather,Deep-seat leather sofa built for comfort and entertaining.,https://example.com/p4
+5,Walnut Mid-Century Sofa,sofa,1099,mid-century,wood,Mid-century inspired sofa with walnut accents and durable upholstery.,https://example.com/p5
+6,Scandinavian Dining Chair,chair,149,scandinavian,wood,Lightweight oak dining chair with ergonomic back support.,https://example.com/p6
+7,Modern Accent Chair,chair,399,modern,fabric,Statement accent chair suitable for living rooms and reading corners.,https://example.com/p7
+8,Industrial Metal Chair,chair,199,industrial,metal,Durable metal chair with industrial loft aesthetic.,https://example.com/p8
+9,Minimalist Lounge Chair,chair,349,minimalist,fabric,Comfortable lounge chair with a compact footprint.,https://example.com/p9
+10,Traditional Upholstered Chair,chair,299,traditional,fabric,Classic upholstered chair designed for versatile home use.,https://example.com/p10
+11,Walnut Dining Table,table,899,mid-century,wood,Solid walnut dining table that seats six comfortably.,https://example.com/p11
+12,Glass Coffee Table,table,299,modern,glass,Tempered glass coffee table with sleek contemporary styling.,https://example.com/p12
+13,Industrial Work Table,table,449,industrial,metal,Metal-frame table suitable for dining or workspace use.,https://example.com/p13
+14,Scandinavian Coffee Table,table,349,scandinavian,wood,Simple oak coffee table with clean Nordic design.,https://example.com/p14
+15,Minimalist Side Table,table,129,minimalist,wood,Compact side table for apartments and bedrooms.,https://example.com/p15
+16,Platform Storage Bed,bed,999,modern,wood,Platform bed with integrated under-bed storage drawers.,https://example.com/p16
+17,Scandinavian Queen Bed,bed,899,scandinavian,wood,Oak queen bed featuring minimalist craftsmanship.,https://example.com/p17
+18,Industrial Metal Bed,bed,749,industrial,metal,Metal bed frame inspired by urban loft interiors.,https://example.com/p18
+19,Minimalist King Bed,bed,1099,minimalist,wood,Low-profile king bed emphasizing simplicity and comfort.,https://example.com/p19
+20,Traditional Panel Bed,bed,1199,traditional,wood,Classic panel bed suitable for larger bedrooms.,https://example.com/p20
+21,Modern Home Office Desk,desk,499,modern,engineered wood,Spacious desk designed for hybrid work setups.,https://example.com/p21
+22,Scandinavian Writing Desk,desk,399,scandinavian,wood,Compact writing desk for small home offices.,https://example.com/p22
+23,Industrial Computer Desk,desk,549,industrial,metal,Large workstation with metal frame and storage shelf.,https://example.com/p23
+24,Minimalist Study Desk,desk,299,minimalist,wood,Simple desk optimized for students and remote workers.,https://example.com/p24
+25,Executive Traditional Desk,desk,899,traditional,wood,Traditional executive desk with generous workspace.,https://example.com/p25
+26,Modern Bookshelf,bookshelf,399,modern,engineered wood,Five-shelf bookcase for books and decorative items.,https://example.com/p26
+27,Scandinavian Bookcase,bookshelf,449,scandinavian,wood,Open shelving unit with natural oak finish.,https://example.com/p27
+28,Industrial Shelf Unit,bookshelf,499,industrial,metal,Metal and wood shelving system for storage and display.,https://example.com/p28
+29,Minimalist Storage Shelf,bookshelf,299,minimalist,wood,Compact shelf unit for apartments and offices.,https://example.com/p29
+30,Traditional Library Shelf,bookshelf,699,traditional,wood,Large bookshelf designed for extensive book collections.,https://example.com/p30
