@@ -46,28 +46,61 @@ export default function Home() {
   }
   
   return (
-    <div className = "max-w-4xl mx-auto p-8">
-      <h1>AI Commerce Assistant</h1>
+    <div className = "max-w-5xl mx-auto p-8">
+      <h1 className = "text-4xl font-bold mb-6">
+        AI Commerce Assistant
+      </h1>
 
       <input
         value = {query}
         onChange = {(e) => setQuery(e.target.value)}
         placeholder = "Ask for furniture recommendations"
+        className = "w-full border rounded-lg p-3 mb-4"
       />
 
-      <button onClick = {handleSearch}>Search</button>
+      <button
+        onClick = {handleSearch}
+        className = "bg-black text-white px-6 py-3 rounded-lg"
+      >Search</button>
 
       {loading && <p>Thinking...</p>}
 
-      <p>{answer}</p>
+      <div className = "border rounded-lg p-4 mt-6">
+        <h2 className = "font-bold mb-2">
+          AI Recommendation
+        </h2>
 
-      {products.map((product) => (
-        <div key = {product.id}>
-          <h3>{product.name}</h3>
-          <p>${product.price}</p>
-          <p>{product.description}</p>
-        </div>
-      ))}
+        <p>{answer}</p>
+      </div>
+
+      <div className = "grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+
+        {products.map((product) => (
+
+          <div
+            key = {product.id}
+            className = "border rounded-lg p-4"
+          >
+            <h3 className = "font-bold">
+              {product.name}
+            </h3>
+
+            <p className = "text-lg">
+              ${product.price}
+            </p>
+
+            <p>
+              {product.description}
+            </p>
+
+            <p className = "mt-2 text-sm">
+              {product.style}
+            </p>
+          </div>
+
+        ))}
+        
+      </div>
     </div>
   );
 }
